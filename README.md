@@ -66,23 +66,23 @@ SmartFileOrganizer/
 
 ###   Source Folder
 
-![](images//img.png) | ![](images/img_1.png)
+![](screenshots//img.png) | ![](screenshots/img_1.png)
 
 ### Empty Organizer Folder
 
-![](images/img_2.png)
+![](screenshots/img_2.png)
 
 ### ADD files
 
-![](images/img_3.png) |  ![](images/img_4.png)
+![](screenshots/img_3.png) |  ![](screenshots/img_4.png)
 
 ### Generate Detail
 
-![](images/img_5.png)
+![](screenshots/img_5.png)
 
 
 ### Organized Folder Structure
-![](images/img_6.png)
+![](screenshots/img_6.png)
 ---
 
 ## 🎯 Learning Outcomes
